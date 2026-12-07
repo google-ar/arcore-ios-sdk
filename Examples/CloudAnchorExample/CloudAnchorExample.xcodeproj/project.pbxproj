@@ -14,6 +14,8 @@
 		3E9E38B32C2A4639004D131D /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E9E38B22C2A4639004D131D /* AppDelegate.swift */; };
 		3E9E38B52C2A4804004D131D /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 3E9E38B42C2A4804004D131D /* GoogleService-Info.plist */; };
 		3E9E38B72C2CB87F004D131D /* andy.usdz in Resources */ = {isa = PBXBuildFile; fileRef = 3E9E38B62C2CB87F004D131D /* andy.usdz */; };
+		E54F4EFD3095184E0036423A /* ARCoreCloudAnchors in Frameworks */ = {isa = PBXBuildFile; productRef = E54F4EFC3095184E0036423A /* ARCoreCloudAnchors */; };
+		E54F4F00309519CB0036423A /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = E54F4EFF309519CB0036423A /* FirebaseDatabase */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -33,6 +35,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E54F4F00309519CB0036423A /* FirebaseDatabase in Frameworks */,
+				E54F4EFD3095184E0036423A /* ARCoreCloudAnchors in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -87,6 +91,8 @@
 			);
 			name = CloudAnchorExample;
 			packageProductDependencies = (
+				E54F4EFC3095184E0036423A /* ARCoreCloudAnchors */,
+				E54F4EFF309519CB0036423A /* FirebaseDatabase */,
 			);
 			productName = CloudAnchorExample;
 			productReference = 3E9E387F2C25E788004D131D /* CloudAnchorExample.app */;
@@ -117,6 +123,8 @@
 			);
 			mainGroup = 3E9E38762C25E788004D131D;
 			packageReferences = (
+				E54F4EFB3095184E0036423A /* XCRemoteSwiftPackageReference "arcore-ios-sdk" */,
+				E54F4EFE309519CB0036423A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
 			);
 			productRefGroup = 3E9E38802C25E788004D131D /* Products */;
 			projectDirPath = "";
@@ -372,6 +380,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E54F4EFB3095184E0036423A /* XCRemoteSwiftPackageReference "arcore-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google-ar/arcore-ios-sdk";
+			requirement = {
+				kind = upToNextMinorVersion;
+				minimumVersion = "1.58.0";
+			};
+		};
+		E54F4EFE309519CB0036423A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E54F4EFC3095184E0036423A /* ARCoreCloudAnchors */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E54F4EFB3095184E0036423A /* XCRemoteSwiftPackageReference "arcore-ios-sdk" */;
+			productName = ARCoreCloudAnchors;
+		};
+		E54F4EFF309519CB0036423A /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E54F4EFE309519CB0036423A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 3E9E38772C25E788004D131D /* Project object */;
 }

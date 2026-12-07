@@ -1,11 +1,6 @@
 Setup instructions for AugmentedFacesExample app.
 
-To use with CocoaPods:
-1) Run pod install.
-2) Open AugmentedFacesExample.xcworkspace.
-3) Change bundle ID, so that you can sign the app with your team.
-
-To use with Swift Package Manager:
-1) Open AugmentedFacesExample.xcodeproj.
-2) Add a dependency on the 'ARCoreAugmentedFaces' product of the ARCore package.
-3) Change bundle ID, so that you can sign the app with your team.
+To use:
+1) Open AugmentedFacesExample.xcodeproj. Xcode downloads the 'ARCoreAugmentedFaces'
+   product of the ARCore Swift package, which the project depends on.
+2) Change bundle ID, so that you can sign the app with your team.

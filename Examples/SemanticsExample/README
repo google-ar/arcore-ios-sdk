@@ -7,22 +7,9 @@ Note: Building with the release config is required for good performance.
 
 ## Install the SDK
 
-You can install the SDK using either CocoaPods or Swift Package Manager.
-
-### Installing the SDK using CocoaPods.
-
-Run the following command from the directory with Podfile:
-
-```
-$ pod install
-```
-
-Open the resulting `.xcworkspace` file (not the project file).
-
-### Installing the SDK using Swift Package Manager.
-
-Open the Xcode project file and add a dependency on the 'ARCoreSemantics'
-product of the ARCore package.
+The Xcode project file (`SemanticsExample.xcodeproj`) depends on the
+'ARCoreSemantics' product of the ARCore Swift package. Xcode downloads it when
+you open the project.
 
 ## Change the bundle ID
 

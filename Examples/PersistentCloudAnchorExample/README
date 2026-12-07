@@ -4,13 +4,7 @@ To use:
 More details are in: https://developers.google.com/ar/develop/ios/cloud-anchors/quickstart
 1) Enable the ARCore API (https://console.cloud.google.com/apis/library/arcore) for your Google Cloud Platform project.
 2) Modify CloudAnchorManager.swift to use your API key (search for 'apiKey').
-3) Integrate with the ARCore SDK (see below).
-4) Change bundle ID, so that you can sign the app with your team.
+3) Change bundle ID, so that you can sign the app with your team.
 
-To integrate with the ARCore SDK using CocoaPods:
-1) Run pod install.
-2) Open PersistentCloudAnchorExample.xcworkspace.
-
-To integrate with the ARCore SDK using Swift Package Manager:
-1) Open PersistentCloudAnchorExample.xcodeproj.
-2) Add a dependency on the 'ARCoreCloudAnchors' product of the ARCore package.
+PersistentCloudAnchorExample.xcodeproj depends on the 'ARCoreCloudAnchors' product of the ARCore
+Swift package. Xcode downloads it when you open the project.

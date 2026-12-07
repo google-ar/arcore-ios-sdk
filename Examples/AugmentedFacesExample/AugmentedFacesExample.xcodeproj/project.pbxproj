@@ -13,6 +13,7 @@
 		3ED15DF62C49CE2E008518F8 /* Face.scnassets in Resources */ = {isa = PBXBuildFile; fileRef = 3ED15DF02C49CE2E008518F8 /* Face.scnassets */; };
 		3ED15DF92C4AD88B008518F8 /* AugmentedFacesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ED15DF82C4AD88B008518F8 /* AugmentedFacesViewModel.swift */; };
 		3ED15DFB2C4AD8C0008518F8 /* FaceMeshGeometryConverter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ED15DFA2C4AD8C0008518F8 /* FaceMeshGeometryConverter.swift */; };
+		E54F4EF1309514BA0036423A /* ARCoreAugmentedFaces in Frameworks */ = {isa = PBXBuildFile; productRef = E54F4EF0309514BA0036423A /* ARCoreAugmentedFaces */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -31,6 +32,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E54F4EF1309514BA0036423A /* ARCoreAugmentedFaces in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -84,6 +86,7 @@
 			);
 			name = AugmentedFacesExample;
 			packageProductDependencies = (
+				E54F4EF0309514BA0036423A /* ARCoreAugmentedFaces */,
 			);
 			productName = AugmentedFacesExample;
 			productReference = 3ED15DCE2C49C6C8008518F8 /* AugmentedFacesExample.app */;
@@ -114,6 +117,7 @@
 			);
 			mainGroup = 3ED15DC52C49C6C8008518F8;
 			packageReferences = (
+				E54F4EEF309514BA0036423A /* XCRemoteSwiftPackageReference "arcore-ios-sdk" */,
 			);
 			productRefGroup = 3ED15DCF2C49C6C8008518F8 /* Products */;
 			projectDirPath = "";
@@ -368,6 +372,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E54F4EEF309514BA0036423A /* XCRemoteSwiftPackageReference "arcore-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google-ar/arcore-ios-sdk";
+			requirement = {
+				kind = upToNextMinorVersion;
+				minimumVersion = "1.58.0";
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E54F4EF0309514BA0036423A /* ARCoreAugmentedFaces */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E54F4EEF309514BA0036423A /* XCRemoteSwiftPackageReference "arcore-ios-sdk" */;
+			productName = ARCoreAugmentedFaces;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 3ED15DC62C49C6C8008518F8 /* Project object */;
 }

@@ -16,6 +16,7 @@
 		3ED8A6592C3462EA00871808 /* CloudAnchorManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ED8A6582C3462EA00871808 /* CloudAnchorManager.swift */; };
 		3ED8A6622C35C65300871808 /* PersistentCloudAnchorExampleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ED8A6612C35C65300871808 /* PersistentCloudAnchorExampleApp.swift */; };
 		3ED8A6642C3613C600871808 /* AnchorInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ED8A6632C3613C600871808 /* AnchorInfo.swift */; };
+		E54F4EFA309517D40036423A /* ARCoreCloudAnchors in Frameworks */ = {isa = PBXBuildFile; productRef = E54F4EF9309517D40036423A /* ARCoreCloudAnchors */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -37,6 +38,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E54F4EFA309517D40036423A /* ARCoreCloudAnchors in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -93,6 +95,7 @@
 			);
 			name = PersistentCloudAnchorExample;
 			packageProductDependencies = (
+				E54F4EF9309517D40036423A /* ARCoreCloudAnchors */,
 			);
 			productName = PersistentCloudAnchorExample;
 			productReference = 3ED8A63F2C3322A900871808 /* PersistentCloudAnchorExample.app */;
@@ -123,6 +126,7 @@
 			);
 			mainGroup = 3ED8A6362C3322A900871808;
 			packageReferences = (
+				E54F4EF8309517D40036423A /* XCRemoteSwiftPackageReference "arcore-ios-sdk" */,
 			);
 			productRefGroup = 3ED8A6402C3322A900871808 /* Products */;
 			projectDirPath = "";
@@ -380,6 +384,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E54F4EF8309517D40036423A /* XCRemoteSwiftPackageReference "arcore-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google-ar/arcore-ios-sdk";
+			requirement = {
+				kind = upToNextMinorVersion;
+				minimumVersion = "1.58.0";
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E54F4EF9309517D40036423A /* ARCoreCloudAnchors */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E54F4EF8309517D40036423A /* XCRemoteSwiftPackageReference "arcore-ios-sdk" */;
+			productName = ARCoreCloudAnchors;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 3ED8A6372C3322A900871808 /* Project object */;
 }

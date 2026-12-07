@@ -38,12 +38,13 @@ ARCore requires a deployment target that is >= 11.0. Also, you must be building
 with at least version 15.0 of the iOS SDK. ARCore binaries no longer contain
 bitcode, which is deprecated with Xcode 14, so if you are building with Xcode 13
 then you must disable bitcode for your project. The SDK can be installed using
-either CocoaPods or Swift Package Manager; see below for details.
+Swift Package Manager; see below for details.
 
 ### Using Swift Package Manager
 
-Starting with the 1.36.0 release, ARCore officially supports installation via
-[Swift Package Manager](https://swift.org/package-manager/):
+Starting with the 1.58.0 release,
+[Swift Package Manager](https://swift.org/package-manager/) is the only
+supported installation method for ARCore:
 
 1.  Go to **File** > **Add Packages** and enter the package URL:
     `https://github.com/google-ar/arcore-ios-sdk`

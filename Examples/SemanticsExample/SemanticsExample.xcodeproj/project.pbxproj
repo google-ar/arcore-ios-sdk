@@ -12,6 +12,7 @@
 		3E209D292C47290800C4992C /* SemanticLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E209D282C47290800C4992C /* SemanticLabel.swift */; };
 		3E209D2B2C47297A00C4992C /* SemanticFraction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E209D2A2C47297A00C4992C /* SemanticFraction.swift */; };
 		3E209D302C481B7E00C4992C /* ARViewContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E209D2F2C481B7E00C4992C /* ARViewContainer.swift */; };
+		E54F4EF7309517290036423A /* ARCoreSemantics in Frameworks */ = {isa = PBXBuildFile; productRef = E54F4EF6309517290036423A /* ARCoreSemantics */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -29,6 +30,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E54F4EF7309517290036423A /* ARCoreSemantics in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -81,6 +83,7 @@
 			);
 			name = SemanticsExample;
 			packageProductDependencies = (
+				E54F4EF6309517290036423A /* ARCoreSemantics */,
 			);
 			productName = SemanticsExample;
 			productReference = 3E209D132C4717F500C4992C /* SemanticsExample.app */;
@@ -111,6 +114,7 @@
 			);
 			mainGroup = 3E209D0A2C4717F500C4992C;
 			packageReferences = (
+				E54F4EF5309517290036423A /* XCRemoteSwiftPackageReference "arcore-ios-sdk" */,
 			);
 			productRefGroup = 3E209D142C4717F500C4992C /* Products */;
 			projectDirPath = "";
@@ -365,6 +369,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E54F4EF5309517290036423A /* XCRemoteSwiftPackageReference "arcore-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google-ar/arcore-ios-sdk";
+			requirement = {
+				kind = upToNextMinorVersion;
+				minimumVersion = "1.58.0";
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E54F4EF6309517290036423A /* ARCoreSemantics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E54F4EF5309517290036423A /* XCRemoteSwiftPackageReference "arcore-ios-sdk" */;
+			productName = ARCoreSemantics;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 3E209D0B2C4717F500C4992C /* Project object */;
 }

@@ -1,4 +1,0 @@
-target 'AugmentedFacesExample'
-use_frameworks!
-platform :ios, '15.0'
-pod 'ARCore/AugmentedFaces', '~> 1.57.0'

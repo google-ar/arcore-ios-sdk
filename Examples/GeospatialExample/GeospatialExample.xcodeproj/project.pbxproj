@@ -15,6 +15,7 @@
 		3E209D002C419B2800C4992C /* spatial-marker-baked.png in Resources */ = {isa = PBXBuildFile; fileRef = 3E209CFD2C419B2800C4992C /* spatial-marker-baked.png */; };
 		3E209D012C419B2800C4992C /* spatial-marker-yellow.png in Resources */ = {isa = PBXBuildFile; fileRef = 3E209CFE2C419B2800C4992C /* spatial-marker-yellow.png */; };
 		3E209D032C419E1900C4992C /* geospatial_marker.usdz in Resources */ = {isa = PBXBuildFile; fileRef = 3E209D022C419E1900C4992C /* geospatial_marker.usdz */; };
+		E54F4EF4309516DD0036423A /* ARCoreGeospatial in Frameworks */ = {isa = PBXBuildFile; productRef = E54F4EF3309516DD0036423A /* ARCoreGeospatial */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -35,6 +36,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E54F4EF4309516DD0036423A /* ARCoreGeospatial in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -90,6 +92,7 @@
 			);
 			name = GeospatialExample;
 			packageProductDependencies = (
+				E54F4EF3309516DD0036423A /* ARCoreGeospatial */,
 			);
 			productName = GeospatialExample;
 			productReference = 3E209CE02C40496F00C4992C /* GeospatialExample.app */;
@@ -120,6 +123,7 @@
 			);
 			mainGroup = 3E209CD72C40496F00C4992C;
 			packageReferences = (
+				E54F4EF2309516DD0036423A /* XCRemoteSwiftPackageReference "arcore-ios-sdk" */,
 			);
 			productRefGroup = 3E209CE12C40496F00C4992C /* Products */;
 			projectDirPath = "";
@@ -380,6 +384,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E54F4EF2309516DD0036423A /* XCRemoteSwiftPackageReference "arcore-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google-ar/arcore-ios-sdk";
+			requirement = {
+				kind = upToNextMinorVersion;
+				minimumVersion = "1.58.0";
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E54F4EF3309516DD0036423A /* ARCoreGeospatial */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E54F4EF2309516DD0036423A /* XCRemoteSwiftPackageReference "arcore-ios-sdk" */;
+			productName = ARCoreGeospatial;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 3E209CD82C40496F00C4992C /* Project object */;
 }
